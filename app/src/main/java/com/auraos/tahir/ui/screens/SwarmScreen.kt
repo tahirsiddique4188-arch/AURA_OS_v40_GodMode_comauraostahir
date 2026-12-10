@@ -296,7 +296,7 @@ fun SwarmScreen(viewModel: AuraViewModel) {
                         task.steps.takeLast(5).forEach { st ->
                             Text(
                                 text = "${st.stepNumber}. ${st.action} -> ${st.detail}",
-                                color = if (st.success) AuraColors.InkSecondary else AuraColors.RoseText,
+                                color = if (st.isSuccess) AuraColors.InkSecondary else AuraColors.RoseText,
                                 fontSize = 11.sp,
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis
